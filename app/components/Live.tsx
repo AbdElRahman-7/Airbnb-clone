@@ -10,7 +10,7 @@ type LiveItem = {
 
 const Live = async() => {
 
-   const liveData = await getLive();
+   const liveData: LiveData = await getLive();
 
 
   return (
